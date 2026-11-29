@@ -206,6 +206,7 @@ input, button, select { font: inherit; }
 #llamada      { --fondo: #0F3D35; --antes: #FFFFFF; --fundido: 36px; }   /* de claro a oscuro: fundido corto, si no queda turbio */
 #recorrido    { --fondo: #EAF7F3; --antes: #0F3D35; --fundido: 36px; }
 #demo         { --fondo: #F5F7F6; --antes: #EAF7F3; }
+#en-directo   { --fondo: #FFFFFF; --antes: #F5F7F6; }
 
 /* En las secciones blancas, la etiqueta pequeña (blanca) no se vería: le damos un fondo suave */
 #competencia .antetitulo,
