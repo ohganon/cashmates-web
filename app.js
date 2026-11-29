@@ -68,21 +68,18 @@ function crearGrupo(nombre, miembros) {
   };
 }
 
-// Datos de ejemplo para la demo: el piso de José (que en la web es "Tú")
+// Datos de ejemplo para la demo: el piso de José (que en la web es "Tú").
+// Lo usan el botón "Cargar ejemplo" y "Pruébalo como José" (acceso.js).
 function datosEjemplo() {
   const datos = datosVacios();
   const piso = datos.grupos.piso;
   const todos = piso.miembros;
 
-  piso.pagos = [
-    nuevoPago('grupal', 60, 'Compra del Mercadona', 'Comida', YO, todos, false),
-    nuevoPago('grupal', 80, 'Luz de noviembre', 'Casa', 'Lucía', todos, false),
-    nuevoPago('grupal', 40, 'Wifi', 'Suscripciones', YO, todos, false),
-    nuevoPago('grupal', 40, 'Limpieza de la escalera', 'Casa', YO, todos, true),
-    nuevoPago('grupal', 12, 'Papel y detergente', 'Casa', 'Marta', todos, false),
-    nuevoPago('personal', 9, 'Cine', 'Ocio', YO, [], false)
-  ];
+  // El piso empieza sin gastos ni deudas: es el primer mes de José
+  // (customer journey). El happy path empieza cuando él apunta la compra de 100 €.
+  piso.pagos = [];
 
+  // El wifi está programado, pero este mes todavía no se ha apuntado
   piso.recurrentes = [
     { id: 1, importe: 40, concepto: 'Wifi', etiqueta: 'Suscripciones',
       pagador: YO, reparto: todos, dia: new Date().getDate(), ultimoMes: mesActual() }
